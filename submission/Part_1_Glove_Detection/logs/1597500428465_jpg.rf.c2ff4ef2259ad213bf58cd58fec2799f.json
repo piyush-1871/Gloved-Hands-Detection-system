@@ -1,0 +1,35 @@
+{
+  "filename": "1597500428465_jpg.rf.c2ff4ef2259ad213bf58cd58fec2799f.jpg",
+  "detections": [
+    {
+      "label": "gloved_hand",
+      "confidence": 0.6286885738372803,
+      "bbox": [
+        2,
+        11,
+        404,
+        395
+      ]
+    },
+    {
+      "label": "gloved_hand",
+      "confidence": 0.518241822719574,
+      "bbox": [
+        2,
+        0,
+        413,
+        200
+      ]
+    },
+    {
+      "label": "bare_hand",
+      "confidence": 0.47702351212501526,
+      "bbox": [
+        0,
+        259,
+        128,
+        416
+      ]
+    }
+  ]
+}

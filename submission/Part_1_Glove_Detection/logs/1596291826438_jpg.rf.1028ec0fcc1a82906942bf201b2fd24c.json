@@ -1,0 +1,45 @@
+{
+  "filename": "1596291826438_jpg.rf.1028ec0fcc1a82906942bf201b2fd24c.jpg",
+  "detections": [
+    {
+      "label": "gloved_hand",
+      "confidence": 0.632922887802124,
+      "bbox": [
+        13,
+        94,
+        382,
+        372
+      ]
+    },
+    {
+      "label": "bare_hand",
+      "confidence": 0.4632120430469513,
+      "bbox": [
+        77,
+        112,
+        366,
+        359
+      ]
+    },
+    {
+      "label": "gloved_hand",
+      "confidence": 0.44546517729759216,
+      "bbox": [
+        0,
+        190,
+        151,
+        415
+      ]
+    },
+    {
+      "label": "gloved_hand",
+      "confidence": 0.3089774250984192,
+      "bbox": [
+        0,
+        0,
+        194,
+        98
+      ]
+    }
+  ]
+}
